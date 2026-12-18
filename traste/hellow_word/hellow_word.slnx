@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="hellow_word/hellow_word.vcxproj" Id="8a78af01-2583-40f9-b124-c77aae1c205c" />
+</Solution>

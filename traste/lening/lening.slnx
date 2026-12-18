@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="lening/lening.vcxproj" Id="9dfa2712-ffb8-4e90-b58b-1ac66346fd2b" />
+</Solution>
